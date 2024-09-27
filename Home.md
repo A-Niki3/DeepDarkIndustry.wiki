@@ -1,4 +1,4 @@
-# Wlcome to the DDI wiki
+# Welcome to the DDI wiki
 # DDI wikiへようこそ
 
 This wiki is in two languages, [JP](https://github.com/A-Niki3/DeepDarkIndustry/wiki/DDI-wiki-JP) & [EN](https://github.com/A-Niki3/DeepDarkIndustry/wiki/DDI-wiki-EN)<br>
