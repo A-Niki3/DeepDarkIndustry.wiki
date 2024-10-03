@@ -6,3 +6,16 @@ You can use this mod for modpack.Perhaps you'd like to add a recipe for this mac
 DDIには機械によるレシピ(WIP)があります。<br>
 このmodはmodpackに使うことができます。その際、crafttweakerや他のレシピ改変modを使ってレシピの改変をしたいと考えることでしょう。<br>
 **そこで、modpack製作者たちのためのマニュアルを作成予定です。**
+***
+## Recipe
+
+## tag
+Here is a summary of the item tag details<br>
+以下にアイテムタグの詳細をまとめます
+### tags
+* ddi:vibration_silencer
+
+### tags detail<br>
+* vibration_silencer<br>
+vibration_silencer will muffle your footsteps.This item tag is intended to be used for boots.<br>
+vibration_silencerは足音を消すDDIオリジナルのタグです。このタグはブーツに使うことを想定して設計しています。<br>
