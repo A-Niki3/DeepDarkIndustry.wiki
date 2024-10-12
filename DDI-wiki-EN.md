@@ -13,11 +13,15 @@ The crystal cutter is a special tool for collecting reverberation shards. Withou
 
 ### Echo locator
 The Echo Locator is an item that allows you to locate nearby deep darks. It is not required if the Deep Dark has already been found or can be found by command or other mods.<br>
-
+(There is a bug)
 ### Wool boots
 Wool boots are boots that allow you to move around without reacting to the Deep Dark's skulk sensors. They are not required, but if you have them, you can explore the Deep Dark a little safer.
-
+(There is a bug)
 ## Mechanic Age
+Craft intermediate materials using echo shard to build your machine!But it's not time for full automation yet.Let's move on to the next era of both manual and machine work.
+
+* Sculk gear
+Sculk gear is the basic material used for all the machines in this mod. Remember, it is the guiding hand of the age and trust that will not change no matter how much time goes by in the future. (1.0.0-alpha is implemented up to this point)
 
 ## Advanced Age
 
