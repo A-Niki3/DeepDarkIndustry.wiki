@@ -2,7 +2,7 @@
 Deep Dark Industryの日本語版wikiページです。
 
 ## 準備
-* modのインストールは[GitHub]()のリリースページまたは、[CurseForge]()で配布しています
+* modのインストールは[GitHub](https://github.com/A-Niki3/DeepDarkIndustry/releases/)のリリースページまたは、[CurseForge](https://www.curseforge.com/minecraft/mc-mods/deep-dark-industry)で配布しています
 * ワールド生成時にボーナスチェストを利用することを推奨しています
 
 ## 探索時代編<br>
