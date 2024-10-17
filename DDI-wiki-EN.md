@@ -1,6 +1,10 @@
 # Welcome to DDI wiki
 This is the Deep Dark Industry wiki (EN version)
 
+## Preparation
+* The mod can be installed on the [GitHub](https://github.com/A-Niki3/DeepDarkIndustry/releases/) release page or distributed on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/deep-dark-industry)
+* We recommend using bonus chests when generating worlds
+
 ## Explorer Age
 This mod doesn't start until you go to the Deep Dark.However, it may be difficult to find the Deep Dark from the very beginning. Furthermore, preparing to explore the Deep Dark or the ancient city may also be a challenge.<br>
 So, let's create three items to start the DDI
