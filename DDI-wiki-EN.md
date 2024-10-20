@@ -20,7 +20,7 @@ The Echo Locator is an item that allows you to locate nearby deep darks. It is n
 
 ### Wool boots
 Wool boots are boots that allow you to move around without reacting to the Deep Dark's skulk sensors. They are not required, but if you have them, you can explore the Deep Dark a little safer.
-(There is a bug)
+
 ## Mechanic Age
 Craft intermediate materials using echo shard to build your machine!But it's not time for full automation yet.Let's move on to the next era of both manual and machine work.
 
