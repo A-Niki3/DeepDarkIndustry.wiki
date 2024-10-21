@@ -13,7 +13,7 @@ So, let's create three items to start the DDI
 * [Wool boots](https://github.com/A-Niki3/DeepDarkIndustry/wiki/Recipes#explorer-age-%E6%8E%A2%E7%B4%A2%E6%99%82%E4%BB%A3)
 
 ### Crystal cutter
-The crystal cutter is a special tool for collecting reverberation shards. Without making this and collecting the shards, the next [mechanic age](https://github.com/A-Niki3/DeepDarkIndustry/wiki/DDI-wiki-EN#Mechanic-Age) cannot begin.<br>
+The crystal cutter is a special tool for echo shards. Without making this and collecting the shards, the next [mechanic age](https://github.com/A-Niki3/DeepDarkIndustry/wiki/DDI-wiki-EN#Mechanic-Age) cannot begin.<br>
 
 ### Echo locator
 The Echo Locator is an item that allows you to locate nearby deep darks. It is not required if the Deep Dark has already been found or can be found by command or other mods.<br>
