@@ -8,6 +8,8 @@ DDIには機械によるレシピ(WIP)があります。<br>
 **そこで、modpack製作者たちのためのマニュアルを作成予定です。**
 ***
 ## Recipe
+Here is a summary of the recipe details<br>
+以下にレシピの詳細をまとめます
 
 ## tag
 Here is a summary of the item tag details<br>
