@@ -11,7 +11,7 @@ DDIには機械によるレシピ(WIP)があります。<br>
 Here is a summary of the recipe details<br>
 以下にレシピの詳細をまとめます
 
-## tag
+## Tag
 Here is a summary of the item tag details<br>
 以下にアイテムタグの詳細をまとめます
 ### tags
