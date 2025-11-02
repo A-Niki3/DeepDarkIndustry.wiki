@@ -4,6 +4,9 @@
 This wiki is in two languages, [JP](https://github.com/A-Niki3/DeepDarkIndustry/wiki/DDI-wiki-JP) & [EN](https://github.com/A-Niki3/DeepDarkIndustry/wiki/DDI-wiki-EN)<br>
 このwikiは[日本語](https://github.com/A-Niki3/DeepDarkIndustry/wiki/DDI-wiki-JP)と[英語](https://github.com/A-Niki3/DeepDarkIndustry/wiki/DDI-wiki-EN)の二つのページがあります<br>
 
+In light of recent developments, we are currently transitioning from 1.19.2 Forge to 1.21.1 NeoForge.<br>
+昨今の情勢を鑑みて、現在1.19.2 Forgeから1.21.1 NeoForgeへと移行を進めています。<br>
+
 We will make sure that there are no differences between languages. However, please note that nuances may change slightly during the translation process.<br>
 言語によって内容に差はないが、もしかしたら翻訳の過程でニュアンスが変わってしまう可能性があることはご承知おきください。<br>
 
