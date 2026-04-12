@@ -13,6 +13,10 @@ Deep Dark Industryの日本語版wikiページです。
 クリスタルカッターは残響の欠片を集めるための専用ツールです。これを作り欠片を集めないと、次の[機械化時代](https://github.com/A-Niki3/DeepDarkIndustry/wiki/DDI-wiki-JP#%E6%A9%9F%E6%A2%B0%E5%8C%96%E6%99%82%E4%BB%A3)を始めることができません。<br>
 ### [エコーロケーター](https://github.com/A-Niki3/DeepDarkIndustry/wiki/Recipes#explorer-age-%E6%8E%A2%E7%B4%A2%E6%99%82%E4%BB%A3)<br>
 エコーロケーターは近くのディープダークの場所を特定できるアイテムです。ディープダークを既に見つけているまたはコマンドや他のmodによって発見できる場合は必須アイテムではありません。<br>
+Config:
+* 半径　　　：大きくすほど検索範囲が広くなるが、負荷が高くなります
+* 縦方向精度：小さくするほど検索精度が高くなるが、負荷が高くなります
+* 横方向精度：小さくするほど検索精度が高くなるが、負荷が高くなります
 
 ### [ウールブーツ](https://github.com/A-Niki3/DeepDarkIndustry/wiki/Recipes#explorer-age-%E6%8E%A2%E7%B4%A2%E6%99%82%E4%BB%A3)<br>
 ウールブーツはディープダークのスカルクセンサーに反応しないよう移動することのできるブーツです。必須ではないがあると少しでも安全にディープダークを探索することができます。<br>
