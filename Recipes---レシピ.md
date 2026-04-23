@@ -1,4 +1,4 @@
-# item recipe
+# item recipe / アイテムレシピ
 ## Explorer Age (探索時代)
 * Crystal cutter / クリスタルカッター<br>
 ![Crystal cutter recipe](https://github.com/A-Niki3/DeepDarkIndustry/blob/main/material/recipe/cc.png)
