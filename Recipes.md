@@ -14,5 +14,13 @@
 ![Sculk gear recipe](https://github.com/A-Niki3/DeepDarkIndustry/blob/main/material/recipe/sg.png)
 
 ## Advanced Age (発展時代)
+* Sculk Amplifier / スカルクアンプ<br>
+![Sculk amplifier recipe](https://github.com/A-Niki3/DeepDarkIndustry/blob/main/material/recipe/scamp.png)
+
+* Sculk Capacitor / スカルクコンデンサ<br>
+![Sculk capacitor recipe](https://github.com/A-Niki3/DeepDarkIndustry/blob/main/material/recipe/sccap.png)
+
+* Sculk Vibrator / スカルク振動子<br>
+![Sculk vibrator recipe](https://github.com/A-Niki3/DeepDarkIndustry/blob/main/material/recipe/scvib.png)
 
 ## Losttechnology Age (ロストテクノロジー)
