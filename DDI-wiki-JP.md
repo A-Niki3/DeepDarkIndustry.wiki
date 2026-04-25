@@ -27,13 +27,13 @@ Config:
 ### [スカルクギア](https://github.com/A-Niki3/DeepDarkIndustry/wiki/Recipes#mechanic-age-%E6%A9%9F%E6%A2%B0%E5%8C%96%E6%99%82%E4%BB%A3)<br>
 スカルクギアはこのmodのあらゆる機械に使う基本素材です。この先どれだけ時代が進んでも変わらない安心と信頼の時代の導き手です覚えておきましょう。(1.0.xはここまでの実装)<br>
 
-### [スカルク振動子]\(url)<br>
+### [スカルク振動子]\(https://github.com/A-Niki3/DeepDarkIndustry/wiki/Recipes#mechanic-age-%E6%A9%9F%E6%A2%B0%E5%8C%96%E6%99%82%E4%BB%A3)<br>
 スカルク振動子は機械化時代の基本機械を作るために必須になってくる電子部品です。
 
-### [スカルク増幅器]\(url)<br>
+### [スカルク増幅器]\(https://github.com/A-Niki3/DeepDarkIndustry/wiki/Recipes#mechanic-age-%E6%A9%9F%E6%A2%B0%E5%8C%96%E6%99%82%E4%BB%A3)<br>
 スカルク増幅器はスカルク振動子同様機械化時代の基本機械に必要な部品です。
 
-### [スカルクコンデンサー]\(url)<br>
+### [スカルクコンデンサー]\(https://github.com/A-Niki3/DeepDarkIndustry/wiki/Recipes#mechanic-age-%E6%A9%9F%E6%A2%B0%E5%8C%96%E6%99%82%E4%BB%A3)<br>
 スカルクコンデンサーは機械化時代の後半である充電を可能にして次の時代へ進むための貴重な足掛かりになります。
 
 ### [シンプルマシンフレーム]\(url)<br>
